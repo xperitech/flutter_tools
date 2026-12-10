@@ -1,3 +1,16 @@
-include: package:lints/recommended.yaml
+include: package:flutter_lints/flutter.yaml
+
 analyzer:
-  exclude: [lib/**.freezed.dart, lib/**.g.dart]
+  exclude:
+    - build/**
+    - example/**
+
+linter:
+  rules:
+    - public_member_api_docs
+    - unawaited_futures
+    - only_throw_errors
+    - prefer_final_locals
+    - prefer_single_quotes
+    - directives_ordering
+    - sort_pub_dependencies

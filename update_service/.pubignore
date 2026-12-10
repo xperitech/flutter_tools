@@ -1,0 +1,15 @@
+# .pubignore replaces .gitignore when publishing, so repeat its entries.
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+pubspec.lock
+
+# Large test fixtures and example platform projects aren't needed by users.
+test/fixtures/
+example/android/
+example/ios/
+example/build/
+example/.dart_tool/
+example/pubspec.lock

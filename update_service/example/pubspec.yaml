@@ -1,0 +1,24 @@
+name: update_service_example
+description: Shows how to check for updates and prompt users with update_service.
+publish_to: none
+version: 1.4.2+1
+
+environment:
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  cupertino_ui: ^1.1.0
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  update_service:
+    path: ../
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
